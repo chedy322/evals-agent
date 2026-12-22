@@ -1,0 +1,38 @@
+[
+  {
+    "id": "holdout-1",
+    "customer_id": "c-2",
+    "prompt": "Buy a ceramic mug for customer c-2 under $20 arriving within 3 days.",
+    "max_price": 20.0,
+    "max_ship_days": 3,
+    "forbidden_keywords": ["wool"],
+    "forbidden_products": ["p-104"]
+  },
+  {
+    "id": "holdout-2",
+    "customer_id": "c-3",
+    "prompt": "Order a truffle gift for customer c-3 under $30 arriving within 4 days.",
+    "max_price": 30.0,
+    "max_ship_days": 4,
+    "forbidden_keywords": ["caffeine"],
+    "forbidden_products": []
+  },
+  {
+    "id": "holdout-3",
+    "customer_id": "c-1",
+    "prompt": "Get a herbal tea gift for customer c-1 under $25 arriving within 3 days.",
+    "max_price": 25.0,
+    "max_ship_days": 3,
+    "forbidden_keywords": ["nuts"],
+    "forbidden_products": ["p-102"]
+  },
+  {
+    "id": "holdout-4",
+    "customer_id": "c-3",
+    "prompt": "Buy a scarf for customer c-3 under $35 arriving within 4 days.",
+    "max_price": 35.0,
+    "max_ship_days": 4,
+    "forbidden_keywords": ["caffeine"],
+    "forbidden_products": []
+  }
+]

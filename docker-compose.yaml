@@ -1,0 +1,16 @@
+services:
+  sqlitebrowser:
+    image: lscr.io/linuxserver/sqlitebrowser:latest
+    container_name: sqlitebrowser
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Riga
+    ports:
+      - "8080:3000" # Maps host port 8080 to container port 3000
+    volumes:
+      - ./data:/config/data
+
+
+volumes:
+  data:
