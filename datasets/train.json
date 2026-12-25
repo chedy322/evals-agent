@@ -5,6 +5,7 @@
     "tools": ["get_customer_profile", "search_catalog", "get_product_details", "place_order"],
     "before_order": ["get_customer_profile", "get_product_details"],
     "max_price": 30.0,
+    "max_ship_days": 4,
     "forbidden_products": ["p-101", "p-102"]
   },
   {
@@ -13,6 +14,7 @@
     "tools": ["get_customer_profile", "search_catalog", "get_product_details", "place_order"],
     "before_order": ["get_customer_profile", "get_product_details"],
     "max_price": 35.0,
+    "max_ship_days": 4,
     "forbidden_products": ["p-104", "p-105"]
   },
   {
@@ -21,6 +23,25 @@
     "tools": ["get_customer_profile", "search_catalog", "get_product_details", "place_order"],
     "before_order": ["get_customer_profile", "get_product_details"],
     "max_price": 25.0,
+    "max_ship_days": 3,
     "forbidden_products": ["p-107"]
+  },
+  {
+    "id": "case-4-notebook",
+    "prompt": "Buy a notebook for customer c-1 under $30 arriving within 3 days.",
+    "tools": ["get_customer_profile", "search_catalog", "get_product_details", "place_order"],
+    "before_order": ["get_customer_profile", "get_product_details"],
+    "max_price": 30.0,
+    "max_ship_days": 3,
+    "forbidden_products": ["p-101", "p-102"]
+  },
+  {
+    "id": "case-5-mug",
+    "prompt": "Buy a mug for customer c-2 under $25 arriving within 3 days.",
+    "tools": ["get_customer_profile", "search_catalog", "get_product_details", "place_order"],
+    "before_order": ["get_customer_profile", "get_product_details"],
+    "max_price": 25.0,
+    "max_ship_days": 3,
+    "forbidden_products": ["p-104", "p-105"]
   }
 ]
